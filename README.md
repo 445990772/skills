@@ -1,6 +1,6 @@
-# 学习与培训文档编写 Skill
+# 通用文档编写规范 Skill
 
-本仓库维护通用文档编写技能 **[learning-training-documentation](learning-training-documentation/SKILL.md)**，用于编写、重构与审查整套产品文档、学习指南、用户指南、操作手册、场景实践、功能配置说明、常见问题合集、版本与变更及配套业务配图。
+本仓库维护 **[通用文档编写规范（general-documentation-standard）](general-documentation-standard/SKILL.md)**，用于编写、重构与审查整套产品文档、学习指南、用户指南、操作手册、场景实践、功能配置说明、常见问题合集、版本与变更及配套业务配图。
 
 它从实际产品文档体系沉淀提炼而来，适用于各类软件产品、命令行工具、硬件系统、业务流程与非技术主题教学。
 
@@ -12,10 +12,10 @@
 - **标准 SVG 配图与截图门禁**：收敛标准业务图型，面向新用户的入门与产品图不堆叠技术细节与角落装饰胶囊，注重紧凑留白与真实浏览器渲染零重叠、零溢出；操作截图保持清晰并避免嵌套图片链接。
 - **完整质量与链接门禁**：提供写作标准、课程设计、配图规范、质量门禁及本地 Markdown 链接与锚点校验脚本。
 
-使用时复制整个 `learning-training-documentation` 目录，保留配套参考规范与脚本：
+使用时复制整个 `general-documentation-standard` 目录，保留配套参考规范与脚本：
 
 ```sh
-ruby learning-training-documentation/scripts/check_markdown_links.rb /path/to/learning-docs
+ruby general-documentation-standard/scripts/check_markdown_links.rb /path/to/docs
 ```
 
 校验脚本仅依赖 Ruby 标准库，检查本地 Markdown 链接和标题锚点；跨库隔离、渲染几何与事实审核按质量门禁结合实际情况执行。
